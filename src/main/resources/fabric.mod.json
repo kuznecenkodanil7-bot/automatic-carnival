@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "chathighlight",
+  "version": "1.0.0",
+  "name": "Chat Highlight Mod",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.chathighlight.ChatHighlightClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
